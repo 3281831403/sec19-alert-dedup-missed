@@ -1,0 +1,8 @@
+[project]
+name = "sec19-alert-dedup-missed"
+version = "0.1.0"
+description = "Alert deduplicator trading dedup F1 against serialized fingerprint bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
